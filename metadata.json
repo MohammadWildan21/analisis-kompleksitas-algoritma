@@ -1,0 +1,6 @@
+{
+  "name": "AKA Lab - Analisis Kompleksitas Algoritma",
+  "description": "Web belajar interaktif Analisis Kompleksitas Algoritma berbahasa Indonesia untuk mahasiswa pemula, lengkap dengan 8 modul, simulasi langkah demi langkah, 64 bank soal, mode ujian UAS, dan lembar contekan siap cetak.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
